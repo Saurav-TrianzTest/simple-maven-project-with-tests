@@ -1,0 +1,59 @@
+# Maven build output
+target/
+
+# Maven wrapper (use system maven only)
+mvnw
+mvnw.cmd
+.mvn/
+
+# Gradle wrapper (not used in this project)
+gradlew
+gradlew.bat
+gradle/wrapper/
+
+# IDE files
+.idea/
+.vscode/
+.settings/
+.classpath
+.project
+*.iml
+*.ipr
+*.iws
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
+.gitignore
+.gitattributes
+
+# Documentation
+*.md
+README*
+LICENSE*
+
+# Logs
+*.log
+logs/
+
+# Test files
+src/test/
+
+# Docker files
+Dockerfile*
+docker-compose*
+.dockerignore
+
+# CI/CD
+Jenkinsfile
+.gitlab-ci.yml
+.github/
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+*~
